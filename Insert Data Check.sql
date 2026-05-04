@@ -1,0 +1,11 @@
+SELECT COUNT(*) AS Stadiums FROM Stadiums;
+SELECT COUNT(*) AS Clubs FROM Clubs;
+SELECT COUNT(*) AS Competitions FROM Competitions;
+SELECT COUNT(*) AS Referees FROM Referees;
+SELECT COUNT(*) AS Coaches FROM Coaches;
+SELECT COUNT(*) AS Players FROM Players;
+SELECT COUNT(*) AS PlayerStamina FROM Player_Stamina;
+SELECT COUNT(*) AS Matches FROM Matches;
+SELECT COUNT(*) AS PlayerStats FROM Player_Statistics;
+SELECT COUNT(*) AS GKStats FROM Goalkeeper_Statistics;
+SELECT COUNT(*) AS CoachStats FROM Coach_Statistics;
